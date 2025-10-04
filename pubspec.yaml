@@ -1,0 +1,59 @@
+name: blue_carbon_mrv
+description: A multi-role Flutter application for Blue Carbon MRV (Monitoring, Reporting, and Verification)
+
+# Prevent publishing to pub.dev
+publish_to: 'none'
+
+# App version
+version: 1.0.0+1
+
+# SDK constraints
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+# Dependencies
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Location Services
+  geolocator: ^10.1.0
+  permission_handler: ^11.1.0
+  
+  # Image Handling
+  image_picker: ^1.0.4
+  
+  # Storage
+  shared_preferences: ^2.2.2
+  
+  # Utilities
+  uuid: ^4.2.1
+
+# Development Dependencies
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Linting
+  flutter_lints: ^3.0.0
+
+# Flutter configuration
+flutter:
+  # Enable Material Design
+  uses-material-design: true
+  
+  # Assets (images, fonts, etc.)
+  assets:
+    - assets/images/
+    
+  # Fonts (optional - using default Material fonts)
+  # fonts:
+  #   - family: Roboto
+  #     fonts:
+  #       - asset: fonts/Roboto-Regular.ttf
+  #       - asset: fonts/Roboto-Bold.ttf
+  #         weight: 700
